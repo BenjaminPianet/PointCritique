@@ -1,7 +1,8 @@
 ---
-titre: "Constitution de la Fédération desCommunes"   
-date: 2026-10-09          
-brouillon: false         
+titre: "Constitution de la Fédération des Communes"
+description: ""
+date: 2026-10-09
+brouillon: false
 ---
 
 ## Préambule
