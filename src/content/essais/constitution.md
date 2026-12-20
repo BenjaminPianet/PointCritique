@@ -1,6 +1,6 @@
 ---
 titre: "Constitution de la Fédération des Communes"
-description: ""
+description: "Une constitution pour une société du plus grand bien"
 date: 2026-10-09
 brouillon: false
 ---

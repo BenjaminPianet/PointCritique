@@ -1,6 +1,6 @@
 ---
 titre: "La conversion des forces"
-description: ""
+description: "Des vertus artificielles et des vertus organiques"
 date: 2026-10-30
 brouillon: false
 ---
